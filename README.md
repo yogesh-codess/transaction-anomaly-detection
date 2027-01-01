@@ -54,4 +54,4 @@ CI runs Python 3.11/3.12 tests and the end-to-end workflow.
 
 6 of 6 local tests passed. 12,000 synthetic records, including 2,400 held-out transactions. No real fraud detection performance is claimed.
 
-Full measured metrics: [demo_metrics.json](reports/demo_metrics.json). Local runtime versions: [environment.json](reports/environment.json). CI workflow is included but remote CI has not been run yet.
+Full measured metrics: [demo_metrics.json](reports/demo_metrics.json). Local runtime versions: [environment.json](reports/environment.json). [GitHub Actions verification](https://github.com/yogesh-codess/transaction-anomaly-detection/actions/runs/53084894161): dependency installation, tests and the complete training workflow passed on Python 3.11 and 3.12.
